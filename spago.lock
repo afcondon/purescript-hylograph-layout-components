@@ -680,14 +680,7 @@
         "zipperarray": "2.0.0"
       }
     },
-    "extra_packages": {
-      "hylograph-graph": {
-        "path": "../purescript-hylograph-graph"
-      },
-      "hylograph-layout": {
-        "path": "../purescript-hylograph-layout"
-      }
-    }
+    "extra_packages": {}
   },
   "packages": {
     "aff": {
@@ -1192,8 +1185,9 @@
       ]
     },
     "hylograph-graph": {
-      "type": "local",
-      "path": "../purescript-hylograph-graph",
+      "type": "registry",
+      "version": "0.3.0",
+      "integrity": "sha256-/0tXvvkDmwJ9VxFprJeE8QZB0Pyv6Aon362lhUWbP/I=",
       "dependencies": [
         "arrays",
         "either",
@@ -1211,8 +1205,9 @@
       ]
     },
     "hylograph-layout": {
-      "type": "local",
-      "path": "../purescript-hylograph-layout",
+      "type": "registry",
+      "version": "0.3.0",
+      "integrity": "sha256-6EuhIjAuhls27XNmyPBqzNWtn3KIMJvmCv9uj3pZJhA=",
       "dependencies": [
         "arrays",
         "either",
