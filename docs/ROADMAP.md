@@ -57,6 +57,23 @@ wants one.
   `maxNodeValue`) and the gallery demos the comparison as small multiples.
   The component always uses the default.
 
+## Publishability
+
+This package builds against the **registry alone** — `hylograph-components`
+0.1.0, `hylograph-layout` 0.3.0 and `hylograph-graph` 0.3.0, all carried by
+package set 80.8.0, with no `extraPackages` at all. Verified 2026-08-26 by
+stripping the workspace block and building.
+
+That is worth knowing because the first draft of this package's `spago.yaml`
+pinned layout and graph to sibling checkouts, with a comment asserting both
+were load-bearing. They were not. The reasoning was carried over from the
+demos workspace, where the *state-machine* demo genuinely does need a
+`hylograph-layout` newer than its tag — but that need comes from
+`DataViz.Layout.StateMachine.Tree` consuming `Data.Graph.InducedTree`, and
+nothing on Sankey's path goes near either.
+
+So nothing blocks a publish except the decision to make one.
+
 ## Open question inherited from the proposal
 
 **Package naming.** `hylograph-layout-components` is long. The proposal

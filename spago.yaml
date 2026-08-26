@@ -1,15 +1,6 @@
 workspace:
   packageSet:
     registry: 80.8.0
-  extraPackages:
-    # Load-bearing, both of them. Package set 80.8.0 carries the published
-    # 0.3.0 of each, but `Data.Graph.InducedTree` post-dates hylograph-graph's
-    # v0.3.0 tag, and hylograph-layout consumes it and is itself ahead of its
-    # own tag. Drop both pins once those two are republished.
-    hylograph-layout:
-      path: ../purescript-hylograph-layout
-    hylograph-graph:
-      path: ../purescript-hylograph-graph
 
 package:
   name: hylograph-layout-components
