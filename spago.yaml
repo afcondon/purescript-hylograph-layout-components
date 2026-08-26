@@ -1,0 +1,37 @@
+workspace:
+  packageSet:
+    registry: 80.8.0
+  extraPackages:
+    # Load-bearing, both of them. Package set 80.8.0 carries the published
+    # 0.3.0 of each, but `Data.Graph.InducedTree` post-dates hylograph-graph's
+    # v0.3.0 tag, and hylograph-layout consumes it and is itself ahead of its
+    # own tag. Drop both pins once those two are republished.
+    hylograph-layout:
+      path: ../purescript-hylograph-layout
+    hylograph-graph:
+      path: ../purescript-hylograph-graph
+
+package:
+  name: hylograph-layout-components
+  description: Chart components whose geometry comes from a layout algorithm —
+    Sankey to begin with. Sibling to hylograph-components, sharing its Theme,
+    Layout, Axis and Frame; the layout primitives do the hard work.
+  publish:
+    version: 0.1.0
+    license: MIT
+    location:
+      githubOwner: afcondon
+      githubRepo: purescript-hylograph-layout-components
+  dependencies:
+    - arrays
+    - effect
+    - foldable-traversable
+    - halogen
+    - hylograph-components
+    - hylograph-layout
+    - hylograph-selection
+    - maybe
+    - ordered-collections
+    - prelude
+    - strings
+    - tuples
