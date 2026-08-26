@@ -95,6 +95,19 @@ everything else `Dimmed`; hovering a ribbon lights up both its endpoints.
 Give a Sankey the same `highlightGroup` as another chart and they coordinate,
 exactly as two bar charts do.
 
+**You must supply the CSS.** Neither this library nor `hylograph-components`
+ships a stylesheet: hovering assigns `.highlight-primary` / `.highlight-related`
+/ `.highlight-dimmed` and leaves presentation to your page. Without rules for
+those classes the classification is computed correctly and is invisible. See
+the CSS section of the [sibling's README](https://github.com/afcondon/purescript-hylograph-components#you-must-supply-the-css)
+for the minimum, and add this for ribbons, which carry a `fill-opacity` of
+their own and so need to gain weight rather than merely keep it:
+
+```css
+.sankey-link.highlight-primary { fill-opacity: 0.85 !important; }
+.sankey-node.highlight-primary { stroke: #111; stroke-width: 1.5px; }
+```
+
 ### Colour
 
 Node colours come from `theme.categoricalPalette`, by node index.
