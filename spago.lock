@@ -5,18 +5,39 @@
         "path": "./",
         "core": {
           "dependencies": [
-            "arrays",
-            "effect",
-            "foldable-traversable",
-            "halogen",
-            "hylograph-components",
-            "hylograph-layout",
-            "hylograph-selection",
-            "maybe",
-            "ordered-collections",
-            "prelude",
-            "strings",
-            "tuples"
+            {
+              "aff": ">=8.0.0 <9.0.0"
+            },
+            {
+              "arrays": ">=7.3.0 <8.0.0"
+            },
+            {
+              "foldable-traversable": ">=6.0.0 <7.0.0"
+            },
+            {
+              "halogen": ">=7.0.0 <8.0.0"
+            },
+            {
+              "hylograph-components": ">=0.1.3 <0.2.0"
+            },
+            {
+              "hylograph-layout": ">=0.7.0 <0.8.0"
+            },
+            {
+              "hylograph-selection": ">=0.8.0 <0.9.0"
+            },
+            {
+              "maybe": ">=6.0.0 <7.0.0"
+            },
+            {
+              "ordered-collections": ">=3.2.0 <4.0.0"
+            },
+            {
+              "prelude": ">=6.0.2 <7.0.0"
+            },
+            {
+              "tuples": ">=7.0.0 <8.0.0"
+            }
           ]
         },
         "test": {
@@ -680,7 +701,13 @@
         "zipperarray": "2.0.0"
       }
     },
-    "extra_packages": {}
+    "extra_packages": {
+      "hylograph-components": "0.1.3",
+      "hylograph-graph": "0.3.2",
+      "hylograph-layout": "0.7.0",
+      "hylograph-selection": "0.8.0",
+      "hylograph-transitions": "0.1.1"
+    }
   },
   "packages": {
     "aff": {
@@ -1166,8 +1193,8 @@
     },
     "hylograph-components": {
       "type": "registry",
-      "version": "0.1.0",
-      "integrity": "sha256-VQXgEBpf6HWva9Imr+g40Uv+m7ucodNOCjHQ2iaAu/k=",
+      "version": "0.1.3",
+      "integrity": "sha256-OV/VLrWs91d5zKeinL9BuQOthTL4b17luzX8tcorSok=",
       "dependencies": [
         "aff",
         "arrays",
@@ -1186,8 +1213,8 @@
     },
     "hylograph-graph": {
       "type": "registry",
-      "version": "0.3.0",
-      "integrity": "sha256-/0tXvvkDmwJ9VxFprJeE8QZB0Pyv6Aon362lhUWbP/I=",
+      "version": "0.3.2",
+      "integrity": "sha256-j8zZNmuSzYWxPlHaO7DQaqKb0ehNAQK+nDgTuGXw7p4=",
       "dependencies": [
         "arrays",
         "either",
@@ -1206,8 +1233,8 @@
     },
     "hylograph-layout": {
       "type": "registry",
-      "version": "0.3.0",
-      "integrity": "sha256-6EuhIjAuhls27XNmyPBqzNWtn3KIMJvmCv9uj3pZJhA=",
+      "version": "0.7.0",
+      "integrity": "sha256-Mg/j92GRocaMhv0/HuIg2eEJ02X36aI6C+RoNcXfOHs=",
       "dependencies": [
         "arrays",
         "either",
@@ -1220,6 +1247,7 @@
         "maybe",
         "numbers",
         "ordered-collections",
+        "orders",
         "prelude",
         "strings",
         "transformers",
@@ -1229,12 +1257,13 @@
     },
     "hylograph-selection": {
       "type": "registry",
-      "version": "0.5.3",
-      "integrity": "sha256-X5x2KqHmGGJCxDJauyJFoBSEekW/ZRKxTm8Hvf096so=",
+      "version": "0.8.0",
+      "integrity": "sha256-Gqnwdr+DyQqmoGtql9ixEesrVJihWO7l+acBTAnfpMI=",
       "dependencies": [
         "arrays",
         "colors",
         "contravariant",
+        "control",
         "datetime",
         "effect",
         "either",
@@ -1259,7 +1288,6 @@
         "typelevel-prelude",
         "unsafe-coerce",
         "web-dom",
-        "web-events",
         "web-html",
         "web-pointerevents",
         "web-uievents"
@@ -1267,8 +1295,8 @@
     },
     "hylograph-transitions": {
       "type": "registry",
-      "version": "0.1.0",
-      "integrity": "sha256-4OxA786UfwAbJYVyLKrbtR7Pc+B1chPKvYkmhh5ye04=",
+      "version": "0.1.1",
+      "integrity": "sha256-GBNkHj4E8qPHPwE98esVmDxsiStdr1IUjpvWyX7pEs4=",
       "dependencies": [
         "arrays",
         "control",
