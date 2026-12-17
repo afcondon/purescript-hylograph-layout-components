@@ -3,7 +3,7 @@ workspace:
     registry: 80.8.0
   extraPackages:
     hylograph-components: "0.1.3"
-    hylograph-layout: "0.7.0"
+    hylograph-layout: "0.7.1"
     hylograph-selection: "0.8.0"
     hylograph-graph: "0.3.2"
     hylograph-transitions: "0.1.1"
