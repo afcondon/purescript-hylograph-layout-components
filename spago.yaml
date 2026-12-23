@@ -1,7 +1,9 @@
 workspace:
   packageSet:
     registry: 87.4.0
-  extraPackages: {}
+  extraPackages:
+    hylograph-components: "0.1.4"
+    hylograph-selection: "2.0.0"
 package:
   name: hylograph-layout-components
   description: Chart components whose geometry comes from a layout algorithm —
